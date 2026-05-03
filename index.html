@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <h1> Mighty-WeldPro</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1>Precision Welding</h1>
+      <p>Fabrication • Repairs • Custom Metal Works</p>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am a professional welder with years of experience in metal fabrication, structural welding, and repairs.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Work</h2>
+    <div class="projects-grid">
+
+      <div class="card" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+        <h3>Metal Gate</h3>
+      </div>
+
+      <div class="card" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1581092919537-1c1d3e9c7a2f">
+        <h3>Railings</h3>
+      </div>
+
+      <div class="card" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1581091215367-59ab6b3f4c9b">
+        <h3>Fabrication</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="services">
+    <h2>Services</h2>
+    <ul>
+      <li>Metal Fabrication</li>
+      <li>Gate & Fence Construction</li>
+      <li>Welding Repairs</li>
+      <li>Custom Jobs</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Call: 080XXXXXXXX</p>
+    <a href="#" class="btn">Get a Quote</a>
+  </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="">
+  </div>
+
+  <a href="https://wa.me/234XXXXXXXXXX" class="whatsapp">💬</a>
+
+
+
+  <script src="script.js"></script>
+    
+</body>
+</html>
