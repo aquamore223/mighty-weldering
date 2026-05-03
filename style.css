@@ -42,7 +42,7 @@ nav a:hover { color: orange; }
 
 .hero {
   height: 100vh;
-  background: url('https://images.unsplash.com/photo-1581091012184-5c1d0e2b3c2d') center/cover no-repeat;
+  background: url(images/The-Future-of-Welding-Trends-and-Innovations-768x513.webp) center/cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
